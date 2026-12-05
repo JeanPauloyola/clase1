@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Clase 1 · Descripción del vehículo
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header>
+   <nav class="wrap">
+    <a class="brand" href="#inicio">
+     <span class="logo">
+      🚘
+     </span>
+     Clase 1
+    </a>
+    <button aria-label="Menú" class="menu" id="menu">
+     ☰
+    </button>
+    <ul id="nav">
+     <li>
+      <a href="#concepto">
+       Concepto
+      </a>
+     </li>
+     <li>
+      <a href="#partes">
+       Partes
+      </a>
+     </li>
+     <li>
+      <a href="#sistemas">
+       Sistemas
+      </a>
+     </li>
+     <li>
+      <a href="#seguridad">
+       Seguridad
+      </a>
+     </li>
+     <li>
+      <a href="#revision">
+       Inspección
+      </a>
+     </li>
+     <li>
+      <a href="#actividad">
+       Actividad
+      </a>
+     </li>
+     <li>
+      <a href="#evaluacion">
+       Evaluación
+      </a>
+     </li>
+     <li>
+      <a href="#glosario">
+       Glosario
+      </a>
+     </li>
+    </ul>
+    <button aria-label="Cambiar tema" class="theme" id="theme">
+     🌙
+    </button>
+   </nav>
+  </header>
+  <main>
+   <section class="hero" id="inicio">
+    <div class="wrap grid">
+     <div>
+      <span class="eyebrow">
+       CEA · Formación básica aplicada · Apoyo teórico
+      </span>
+      <h1>
+       Descripción del vehículo
+      </h1>
+      <p>
+       Reconoce las partes, los controles y los sistemas del vehículo para conducir de manera segura y responsable.
+      </p>
+      <div class="actions">
+       <a class="btn primary" href="#concepto">
+        Comenzar clase
+       </a>
+       <a class="btn secondary" href="#evaluacion">
+        Evaluación
+       </a>
+      </div>
+     </div>
+     <div class="card">
+      <div class="big">
+       01
+      </div>
+      <h2>
+       Objetivo de aprendizaje
+      </h2>
+      <p>
+       Identificar componentes, explicar su función y reconocer riesgos antes de iniciar un recorrido.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section id="concepto">
+    <div class="wrap">
+     <div class="head">
+      <h2>
+       01 · Concepto y clasificación
+      </h2>
+      <p>
+       Introducción didáctica: reconocer el vehículo según su función y configuración.
+      </p>
+     </div>
+     <div class="changes">
+      <article class="change">
+       <h3>
+        Vehículo
+       </h3>
+       <p>
+        Medio de transporte de personas o cosas. Un vehículo automotor cuenta con un sistema de propulsión propio.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Motocicleta
+       </h3>
+       <p>
+        Vehículo de dos ruedas; sus mandos y equilibrio requieren técnicas específicas.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Automóvil
+       </h3>
+       <p>
+        Vehículo destinado principalmente al transporte de personas. Puede tener transmisión manual o automática.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Camioneta
+       </h3>
+       <p>
+        Configuración que puede destinarse al transporte de personas o carga según sus características.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Bus y camión
+       </h3>
+       <p>
+        Vehículos destinados al transporte de pasajeros o mercancías, respectivamente.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Articulado
+       </h3>
+       <p>
+        Conjunto de unidades acopladas; exige reconocer los elementos de unión y sus controles.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section id="partes">
+    <div class="wrap">
+     <div class="head">
+      <h2>
+       02 · Partes esenciales y controles
+      </h2>
+      <p>
+       Manual de referencia, pp. 61–64. Selecciona el vehículo para consultar la lámina original.
+      </p>
+     </div>
+     <div class="filters" id="tabs">
+      <button class="filter active" data-tab="0">
+       Motocicleta
+      </button>
+      <button class="filter" data-tab="1">
+       Automóvil
+      </button>
+      <button class="filter" data-tab="2">
+       Articulado
+      </button>
+     </div>
+     <div class="card plate">
+      <img alt="Lámina del manual, página 61" src="img/lamina-1.png"/>
+     </div>
+     <div class="card plate" hidden="">
+      <img alt="Lámina del manual, página 62" src="img/lamina-2.png"/>
+     </div>
+     <div class="card plate" hidden="">
+      <img alt="Lámina del manual, página 63" src="img/lamina-3.png"/>
+     </div>
+     <div class="changes">
+      <article class="change">
+       <h3>
+        Exterior
+       </h3>
+       <p>
+        Carrocería, capó, puertas, parabrisas, espejos, luces y llantas: reconocer su ubicación y estado.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Interior
+       </h3>
+       <p>
+        Volante, tablero, cinturón, pedales, selector de cambios y freno de estacionamiento.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Mandos de motocicleta
+       </h3>
+       <p>
+        Maniguetas, acelerador, selector de cambios y mandos de frenado; su configuración depende del modelo.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section id="sistemas">
+    <div class="wrap">
+     <div class="head">
+      <h2>
+       03 · Sistemas del vehículo
+      </h2>
+      <p>
+       Explicaciones introductorias complementarias; el manual desarrolla especialmente los sistemas de seguridad.
+      </p>
+     </div>
+     <div class="changes">
+      <article class="change">
+       <h3>
+        Motor
+       </h3>
+       <p>
+        Genera la fuerza motriz; puede ser de combustión o eléctrico.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Transmisión
+       </h3>
+       <p>
+        Transfiere la fuerza motriz a las ruedas. En un vehículo manual, el embrague permite acoplar y desacoplar el motor de la transmisión.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Dirección
+       </h3>
+       <p>
+        Permite orientar el vehículo.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Suspensión
+       </h3>
+       <p>
+        Ayuda a mantener el contacto de las ruedas con la vía y amortigua irregularidades.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Frenos
+       </h3>
+       <p>
+        Reducen la velocidad y permiten detener el vehículo. El freno de estacionamiento lo mantiene inmovilizado.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Sistema eléctrico
+       </h3>
+       <p>
+        Alimenta luces, instrumentos y otros equipos.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Refrigeración
+       </h3>
+       <p>
+        Controla la temperatura de funcionamiento.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Lubricación
+       </h3>
+       <p>
+        Reduce la fricción y el desgaste de componentes que requieren lubricante.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Llantas
+       </h3>
+       <p>
+        Transmiten fuerzas de frenado, aceleración y dirección al pavimento.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section id="seguridad">
+    <div class="wrap">
+     <div class="head">
+      <h2>
+       04 · Seguridad activa y pasiva
+      </h2>
+      <p>
+       Manual, pp. 66–82.
+      </p>
+     </div>
+     <div class="two">
+      <div class="card">
+       <h3>
+        Activa · prevenir el choque
+       </h3>
+       <p>
+        Frenos, ABS, iluminación, dirección, suspensión y control de estabilidad. El ABS ayuda a evitar el bloqueo de las ruedas durante el frenado.
+       </p>
+      </div>
+      <div class="card">
+       <h3>
+        Pasiva · reducir las lesiones
+       </h3>
+       <p>
+        Cinturones, apoyacabezas, sistemas de retención infantil y bolsas de aire. No sustituyen una conducción preventiva.
+       </p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="revision">
+    <div class="wrap">
+     <div class="head">
+      <h2>
+       05 · Inspección preoperacional
+      </h2>
+      <p>
+       Manual, p. 65. Lista de práctica: marca únicamente los elementos comprobados que correspondan al vehículo.
+      </p>
+     </div>
+     <div class="card">
+      <div id="checklist">
+       <label class="check">
+        <input type="checkbox"/>
+        Líquidos: verificar niveles según el fabricante, con el vehículo apagado y en condiciones seguras.
+       </label>
+       <label class="check">
+        <input type="checkbox"/>
+        Frenos: observar señales de anomalía o fugas.
+       </label>
+       <label class="check">
+        <input type="checkbox"/>
+        Sistema eléctrico y luces: comprobar funcionamiento según el procedimiento del vehículo.
+       </label>
+       <label class="check">
+        <input type="checkbox"/>
+        Llantas: revisar presión recomendada, desgaste y daños visibles.
+       </label>
+       <label class="check">
+        <input type="checkbox"/>
+        Espejos: limpieza, estado y ajuste.
+       </label>
+       <label class="check">
+        <input type="checkbox"/>
+        Motocicleta: revisar kit de arrastre cuando aplique.
+       </label>
+       <label class="check">
+        <input type="checkbox"/>
+        Cuatro o más ruedas: carrocería, puertas y limpiaparabrisas.
+       </label>
+       <label class="check">
+        <input type="checkbox"/>
+        Articulado: perno rey y quinta rueda, cuando corresponda.
+       </label>
+      </div>
+      <p aria-live="polite" id="progress">
+       0 de 8 puntos marcados
+      </p>
+      <button class="btn secondary" id="resetcheck">
+       Reiniciar
+      </button>
+      <p>
+       <strong>
+        Importante:
+       </strong>
+       si detectas una anomalía que compromete la seguridad, no conduzcas hasta resolverla. Esta lista no sustituye el manual del fabricante ni una revisión técnica.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section id="actividad">
+    <div class="wrap">
+     <div class="head">
+      <h2>
+       06 · Actividad en el aula
+      </h2>
+      <p>
+       Reconocimiento guiado con el vehículo inmovilizado.
+      </p>
+     </div>
+     <div class="card">
+      <h3>
+       Reto: identifica, explica y decide
+      </h3>
+      <ol>
+       <li>
+        Localiza cinco componentes exteriores y cinco mandos.
+       </li>
+       <li>
+        Explica la función de cada uno.
+       </li>
+       <li>
+        Identifica los testigos del tablero utilizando el manual del fabricante.
+       </li>
+       <li>
+        Clasifica tres elementos de seguridad activa y tres de seguridad pasiva.
+       </li>
+       <li>
+        Simula la inspección y explica qué harías ante una anomalía.
+       </li>
+      </ol>
+      <p>
+       <b>
+        Criterio de logro:
+       </b>
+       identifica correctamente los componentes, explica su función y toma decisiones seguras.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section id="evaluacion">
+    <div class="wrap">
+     <div class="head">
+      <h2>
+       07 · Evaluación interactiva
+      </h2>
+      <p>
+       10 preguntas originales de práctica, no oficiales. Meta pedagógica sugerida: 80 %.
+      </p>
+     </div>
+     <form class="card" id="quiz">
+     </form>
+     <div aria-live="polite" class="card" hidden="" id="result">
+     </div>
+    </div>
+   </section>
+   <section id="glosario">
+    <div class="wrap">
+     <div class="head">
+      <h2>
+       08 · Glosario
+      </h2>
+      <p>
+       Consulta rápida.
+      </p>
+     </div>
+     <div class="changes">
+      <article class="change">
+       <h3>
+        Testigo
+       </h3>
+       <p>
+        Indicador del tablero que informa sobre un estado o una advertencia.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        ABS
+       </h3>
+       <p>
+        Sistema antibloqueo de frenos.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Carrocería
+       </h3>
+       <p>
+        Estructura exterior que conforma el cuerpo del vehículo.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Kit de arrastre
+       </h3>
+       <p>
+        Conjunto de transmisión por cadena, piñón y corona, cuando aplica.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Quinta rueda
+       </h3>
+       <p>
+        Dispositivo de acoplamiento del tractocamión con el semirremolque.
+       </p>
+      </article>
+      <article class="change">
+       <h3>
+        Preoperacional
+       </h3>
+       <p>
+        Verificación antes de utilizar el vehículo.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section id="fuentes">
+    <div class="wrap">
+     <div class="head">
+      <h2>
+       09 · Fuentes y alcance
+      </h2>
+      <p>
+       Material de apoyo para el instructor.
+      </p>
+     </div>
+     <div class="card">
+      <p>
+       <b>
+        Manual de referencia para la conducción de vehículos
+       </b>
+       , sección 2.1.4, pp. 61–88. Láminas originales de las pp. 61–63 incorporadas desde el PDF suministrado.
+      </p>
+      <p>
+       <b>
+        Resolución 202230400009425 del 24 de febrero de 2022
+       </b>
+       , apartado 1.6.2, módulo 2: Formación básica aplicada, página 12 del PDF suministrado. Incluye reconocimiento del vehículo y revisión preoperacional. Esta clase es una introducción teórica de apoyo a dicho módulo, no un reemplazo de la práctica.
+      </p>
+      <p>
+       Clasificación introductoria, explicaciones generales, actividades y preguntas: elaboración pedagógica complementaria. No se verificaron modificaciones normativas posteriores.
+      </p>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   Clase 1 · Material pedagógico para aspirantes a conductores ·
+   <a href="#fuentes">
+    Fuentes
+   </a>
+  </footer>
+  <button aria-label="Volver arriba" id="top">
+   ↑
+  </button>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
